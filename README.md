@@ -40,4 +40,4 @@ Run `pnpm release` to run tests and let Extension.js build and package `dist/met
 
 Extension.js packages the compiled extension and static files from `public/`. The ZIP has `manifest.json` at its root and excludes `scripts/`, `docs/`, `node_modules/`, package manifests, lockfiles, and development reload code. Requires Node.js and pnpm; no system ZIP utilities or custom packaging scripts are needed.
 
-Inter is bundled locally. [Font license](public/Inter-LICENSE.txt).
+Allo Variable Friendly is bundled locally. [Font license](public/Allo-LICENSE.txt).

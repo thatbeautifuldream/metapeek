@@ -1,6 +1,6 @@
 # MetaPeek design notes
 
-Research date: October 27, 2026. Consulted the connected Mobbin MCP and examined six web screen previews from Linear and Vercel. The implementation remains plain HTML, CSS, and JavaScript with a bundled Inter font. The extension has no runtime packages, additional permissions, or backend. Extension.js provides development and production tooling.
+Research date: October 27, 2026. Consulted the connected Mobbin MCP and examined six web screen previews from Linear and Vercel. The implementation remains plain HTML, CSS, and JavaScript with a bundled Allo font. The extension has no runtime packages, additional permissions, or backend. Extension.js provides development and production tooling.
 
 ## References applied
 
@@ -41,4 +41,4 @@ Verification: eleven dependency-free tests pass, including a regression for this
 
 ## Build and release tooling
 
-Extension.js owns production builds and ZIP creation through `extension build --browser=chrome --zip`. The custom packaging script was removed. Release assets are written to `dist/metapeek.zip`; `pnpm release` runs tests before that command. The font license lives in `public/Inter-LICENSE.txt` so the library includes it as a static asset.
+Extension.js owns production builds and ZIP creation through `extension build --browser=chrome --zip`. The custom packaging script was removed. Release assets are written to `dist/metapeek.zip`; `pnpm release` runs tests before that command. The font license lives in `public/Allo-LICENSE.txt` so the library includes it as a static asset.
